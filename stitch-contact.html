@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Contact Us | A3 Associates (Pvt) Ltd.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Shared Style & Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#cb8818",
+                    "petroleum-gradient-end": "#1B2A4E",
+                    "primary-fixed": "#7bf6e9",
+                    "surface-container": "#eceef0",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#00504a",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#5cdacd",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed": "#dae2ff",
+                    "outline-variant": "#bcc9c6",
+                    "error": "#ba1a1a",
+                    "primary-container": "#0fa89c",
+                    "tertiary-fixed-dim": "#ffb956",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#c2d1fe",
+                    "on-background": "#191c1e",
+                    "surface": "#f7f9fb",
+                    "background": "#f7f9fb",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#091a3d",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary": "#835400",
+                    "text-on-dark": "#FFFFFF",
+                    "on-tertiary-fixed": "#2a1800",
+                    "on-primary-container": "#003531",
+                    "surface-tint": "#006a62",
+                    "secondary": "#4f5d85",
+                    "primary": "#006a62",
+                    "secondary-fixed-dim": "#b7c6f2",
+                    "on-secondary-fixed-variant": "#37466b",
+                    "surface-container-high": "#e6e8ea",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-fixed-dim": "#5cdacd",
+                    "on-tertiary-container": "#432900",
+                    "surface-dark": "#111B33",
+                    "on-tertiary-fixed-variant": "#633f00",
+                    "outline": "#6c7a77",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#3d4947",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#4a5980",
+                    "tertiary-fixed": "#ffddb5",
+                    "on-primary-fixed": "#00201d",
+                    "petroleum-gradient-start": "#0FA89C"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "margin-mobile": "20px",
+                    "base": "8px",
+                    "margin-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Open Sans"],
+                    "label-md": ["Open Sans"],
+                    "headline-md": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Open Sans"],
+                    "display-lg": ["Montserrat"],
+                    "caption": ["Open Sans"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .geometric-overlay {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(27, 42, 78, 0.08);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #006a62;
+            box-shadow: 0 0 0 2px rgba(0, 106, 98, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dark shadow-[0_4px_20px_rgba(27,42,78,0.08)]">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto">
+<div class="h-12 w-48 flex items-center"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-12 w-auto object-contain"></div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Products</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Industries</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-label-md text-label-md transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-tertiary text-white px-6 py-3 rounded-lg font-label-md hover:bg-tertiary-container transition-all transform active:scale-95 shadow-sm">
+                Get a Quote
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-20 overflow-hidden bg-petroleum-gradient-end">
+<div class="absolute inset-0 z-0 opacity-40">
+<div class="w-full h-full bg-cover bg-center" data-alt="A professional aerial view of a modern corporate business district at dusk. The scene is dominated by tall glass skyscrapers with interior lights glowing warmly, reflecting a high-end corporate atmosphere. The lighting is moody with deep blues and teals, matching a professional B2B energy sector aesthetic. Minimalist and sharp." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWlmX4sdJ1voqgzUN2aJderNy09DdFABaUvz0twkJggXcKJdEVtkGI8YPWYTzGsQGxdhL-Fm99nBEtKJ5HijOSpOy0oJFFCoUCfvRmIGemshL5mDBequVc98y5LowV6UJnjSnplP9TcS9ViOiRSJH0ojIZZp2-HLm2fllygoUU7T864CbQzDIeHfjAjWET-PrnHXRCm2RRrs5ai8kQdDaGOiW4iAjiGTryT1kwfYySg_zmO6CcpuQ-KGMORW52nOUOPFc8pHsjW_e4')"></div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-petroleum-gradient-end via-petroleum-gradient-end/80 to-transparent z-10"></div>
+<div class="hero-pattern absolute inset-0 z-20"></div>
+<div class="relative z-30 px-margin-desktop py-section-padding max-w-7xl mx-auto flex flex-col items-start justify-center">
+<span class="text-primary-fixed font-label-md tracking-widest uppercase mb-4">Connect with Excellence</span>
+<h1 class="font-display-lg text-display-lg text-white max-w-2xl mb-6">
+                Get in Touch
+            </h1>
+<p class="font-body-lg text-body-lg text-white/80 max-w-xl">
+                Ready to optimize your energy supply chain? Our industrial experts are available to discuss your requirements and provide tailored petroleum solutions.
+            </p>
+</div>
+<div class="absolute bottom-0 right-0 w-1/3 h-1/2 opacity-10 pointer-events-none transform translate-y-1/4">
+<svg fill="none" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M100 0L186.603 50V150L100 200L13.3975 150V50L100 0Z" fill="white"></path>
+</svg>
+</div>
+</header>
+<!-- Contact Content Section -->
+<main class="relative z-40 -mt-20 px-margin-desktop pb-section-padding max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-10 card-shadow border-t-4 border-primary transition-all duration-700 opacity-100 translate-y-0">
+<h2 class="font-headline-lg text-headline-lg text-petroleum-gradient-end mb-2">Send us a Message</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">We usually respond within one business day.</p>
+<form class="space-y-6" id="contactForm">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block">Full Name</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface border border-outline-variant font-body-md transition-all" placeholder="John Doe" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block">Email Address</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface border border-outline-variant font-body-md transition-all" placeholder="john@company.com" type="email">
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block">Company Name</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface border border-outline-variant font-body-md transition-all" placeholder="A3 Associates" type="text">
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block">Phone Number</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface border border-outline-variant font-body-md transition-all" placeholder="+92 XXX XXXXXXX" type="tel">
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant block">Your Message</label>
+<textarea class="w-full p-4 rounded-lg bg-surface border border-outline-variant font-body-md transition-all resize-none" placeholder="How can we assist your business today?" rows="5"></textarea>
+</div>
+<div class="flex items-center space-x-2 pb-2">
+<input class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4" id="consent" type="checkbox">
+<label class="font-caption text-caption text-on-surface-variant" for="consent">I agree to the privacy policy and terms of service.</label>
+</div>
+<button class="w-full md:w-auto px-10 py-4 bg-tertiary-container text-white font-label-md rounded-lg hover:brightness-110 active:scale-95 transition-all shadow-lg flex items-center justify-center space-x-2" type="submit">
+<span class="">Submit Inquiry</span>
+<span class="material-symbols-outlined text-lg">send</span>
+</button>
+</form>
+</div>
+<!-- Side Info & Map -->
+<div class="lg:col-span-5 space-y-gutter">
+<!-- Info Card -->
+<div class="bg-petroleum-gradient-end rounded-xl p-10 text-white relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 transition-transform group-hover:scale-110 duration-500">
+<span class="material-symbols-outlined text-8xl" style="font-variation-settings: 'FILL' 1;">contact_support</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-8">Contact Information</h3>
+<div class="space-y-8 relative z-10">
+<div class="flex items-start space-x-4">
+<div class="bg-white/10 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">mail</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary-fixed">Email Us</p>
+<a class="font-body-md text-body-md hover:text-primary-fixed transition-colors" href="mailto:info@a3associate.pk">info@a3associate.pk</a>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="bg-white/10 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary-fixed">language</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-primary-fixed">Visit Website</p>
+<a class="font-body-md text-body-md hover:text-primary-fixed transition-colors" href="http://www.a3associate.pk" target="_blank">www.a3associate.pk</a>
+</div>
+</div>
+<div class="pt-6 border-t border-white/10">
+<p class="font-label-md text-label-md text-white/60 mb-4">Follow our journey</p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.48.75 2.78 1.89 3.54-.7-.02-1.35-.22-1.92-.53v.05c0 2.06 1.47 3.78 3.42 4.17-.36.1-.73.15-1.11.15-.27 0-.53-.03-.79-.08.54 1.68 2.11 2.9 3.97 2.93-1.45 1.14-3.29 1.82-5.28 1.82-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Map Card -->
+<div class="bg-surface-container rounded-xl overflow-hidden card-shadow relative min-h-[300px] transition-all duration-700 opacity-100 translate-y-0">
+<div class="absolute inset-0 w-full h-full bg-slate-200 flex items-center justify-center overflow-hidden" data-location="Karachi, Pakistan">
+<div class="w-full h-full bg-cover bg-center" data-alt="A stylized, minimalist map illustration of Karachi, Pakistan. The map features a clean, high-contrast palette of navy blue and teal, highlighting main industrial arteries and ports. The aesthetic is corporate and technical, with a central red industrial pin indicating a specific office location. Minimal labels and geometric clarity." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB8T2BydFGP3yZsSKnCWZfSxxs4Wr7FsrL67ao6iV3T0yTheBSO9h4lNH03lOweZFCvrX13H9Zn3WO_ZMmUkSpOQBp1I1RP04xaS-h-SIFec0Y-ieTWjrrVGxwLbh-ZJUJKngZNPlavXXMgjbDCsqWsr_BeGPiRkjeNDU2PZMDbDsqR9ZlvWj_qvbdbTVtRye7bGQYbAez-J-6vuJzhpWvK3aSKzaXzhd7fD2dhlNyKdRmzM1CJzmcuZjyId9NfJPcJFaIxCG9ZYpVU')"></div>
+<div class="absolute inset-0 bg-petroleum-gradient-end/5 flex flex-col items-center justify-center p-6 text-center">
+<div class="bg-white p-4 rounded-xl shadow-lg border-b-4 border-tertiary max-w-[200px] mb-4">
+<span class="material-symbols-outlined text-tertiary text-4xl mb-2" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<p class="font-label-md text-label-md text-petroleum-gradient-end">A3 Associates Head Office</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAQ / Call to Action Transition -->
+<section class="bg-surface py-section-padding px-margin-desktop overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-petroleum-gradient-end mb-6">Common Inquiries</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container-low rounded-lg p-4 cursor-pointer transition-all hover:bg-surface-container-high" open="">
+<summary class="font-label-md text-label-md text-on-surface flex justify-between items-center list-none">
+                            What industries do you serve?
+                            <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3 pr-8">
+                            We primarily partner with power plants, industrial manufacturing facilities, and aviation companies, providing consistent energy supplies and logistics solutions.
+                        </p>
+</details>
+<details class="group bg-surface-container-low rounded-lg p-4 cursor-pointer transition-all hover:bg-surface-container-high">
+<summary class="font-label-md text-label-md text-on-surface flex justify-between items-center list-none">
+                            Do you provide international shipping?
+                            <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant mt-3 pr-8">
+                            Yes, A3 Associates manages complex international trade logistics and petroleum storage across key global corridors.
+                        </p>
+</details>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="relative bg-white border border-outline-variant p-8 rounded-xl card-shadow transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center space-x-4 mb-4">
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end">Immediate Support?</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        For urgent supply chain disruptions or operational queries, please contact our 24/7 industrial hotline.
+                    </p>
+<a class="inline-flex items-center space-x-2 font-label-md text-primary hover:underline group" href="#">
+<span class="">Access Client Portal</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full relative bg-petroleum-gradient-end dark:bg-surface-dark border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-padding w-full max-w-7xl mx-auto">
+<div class="col-span-1">
+<div class="h-12 w-48 flex items-center mb-6"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-12 w-auto object-contain"></div>
+<p class="text-surface-variant/80 font-body-md text-body-md mb-8">
+                    Empowering industries through reliable energy supply chains and petroleum expertise since 2024.
+                </p>
+</div>
+<div class="col-span-1">
+<h4 class="text-tertiary-fixed font-bold mb-6 font-label-md">Company</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">About Us</a></li>
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">Industries</a></li>
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">Products</a></li>
+<li class=""><a class="text-tertiary-fixed font-bold" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-tertiary-fixed font-bold mb-6 font-label-md">Connect</h4>
+<ul class="space-y-4">
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="mailto:info@a3associate.pk">info@a3associate.pk</a></li>
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">LinkedIn</a></li>
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">Twitter</a></li>
+<li class=""><a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">Instagram</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="text-tertiary-fixed font-bold mb-6 font-label-md">Region</h4>
+<p class="text-surface-variant/80 font-body-md mb-4">Pakistan Head Office</p>
+<div class="p-4 bg-white/5 rounded-lg border border-white/10">
+<p class="text-surface-variant/80 font-caption text-caption">Available Mon-Sat: 09:00 - 18:00 (PST)</p>
+</div>
+</div>
+</div>
+<div class="w-full py-8 px-margin-desktop border-t border-white/5 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+<p class="text-surface-variant/80 font-caption text-caption">
+                © 2024 A3 Associates (Pvt) Ltd. All rights reserved.
+            </p>
+<div class="flex space-x-6">
+<a class="text-surface-variant/80 font-caption hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-surface-variant/80 font-caption hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.innerHTML = `
+                <span class="animate-spin material-symbols-outlined">sync</span>
+                <span>Sending...</span>
+            `;
+
+            setTimeout(() => {
+                btn.innerHTML = `
+                    <span class="material-symbols-outlined">check_circle</span>
+                    <span>Sent Successfully!</span>
+                `;
+                btn.classList.remove('bg-tertiary-container');
+                btn.classList.add('bg-primary');
+                
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.add('bg-tertiary-container');
+                    btn.classList.remove('bg-primary');
+                    btn.disabled = false;
+                    this.reset();
+                }, 3000);
+            }, 1500);
+        });
+
+        // Simple scroll observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-shadow').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

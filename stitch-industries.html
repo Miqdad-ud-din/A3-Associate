@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Industries We Serve | A3 Associates (Pvt) Ltd.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;family=Open+Sans:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#cb8818",
+                    "petroleum-gradient-end": "#1B2A4E",
+                    "primary-fixed": "#7bf6e9",
+                    "surface-container": "#eceef0",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#00504a",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#5cdacd",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed": "#dae2ff",
+                    "outline-variant": "#bcc9c6",
+                    "error": "#ba1a1a",
+                    "primary-container": "#0fa89c",
+                    "tertiary-fixed-dim": "#ffb956",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#c2d1fe",
+                    "on-background": "#191c1e",
+                    "surface": "#f7f9fb",
+                    "background": "#f7f9fb",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#091a3d",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary": "#835400",
+                    "text-on-dark": "#FFFFFF",
+                    "on-tertiary-fixed": "#2a1800",
+                    "on-primary-container": "#003531",
+                    "surface-tint": "#006a62",
+                    "secondary": "#4f5d85",
+                    "primary": "#006a62",
+                    "secondary-fixed-dim": "#b7c6f2",
+                    "on-secondary-fixed-variant": "#37466b",
+                    "surface-container-high": "#e6e8ea",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-fixed-dim": "#5cdacd",
+                    "on-tertiary-container": "#432900",
+                    "surface-dark": "#111B33",
+                    "on-tertiary-fixed-variant": "#633f00",
+                    "outline": "#6c7a77",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#3d4947",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#4a5980",
+                    "tertiary-fixed": "#ffddb5",
+                    "on-primary-fixed": "#00201d",
+                    "petroleum-gradient-start": "#0FA89C"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "margin-mobile": "20px",
+                    "base": "8px",
+                    "margin-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Open Sans"],
+                    "label-md": ["Open Sans"],
+                    "headline-md": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Open Sans"],
+                    "display-lg": ["Montserrat"],
+                    "caption": ["Open Sans"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .geometric-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%23006a62' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .industry-card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(27, 42, 78, 0.12);
+        }
+        .chevron-divider {
+            clip-path: polygon(0 0, 50% 40px, 100% 0, 100% 100%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dark shadow-[0_4px_20px_rgba(27,42,78,0.08)]">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto">
+<div class="h-12 flex items-center"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-12 w-auto object-contain"></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Products</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Industries</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Contact</a>
+</div>
+<button class="bg-[#F2A93B] text-white px-6 py-3 rounded-lg font-label-md hover:bg-tertiary-container transition-all active:scale-95">
+                Get a Quote
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-petroleum-gradient-end/60 z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A wide-angle, cinematic view of a massive modern industrial manufacturing plant at dusk. The scene is illuminated by cool blue and teal site lights with warm orange highlights reflecting off polished steel structures and pipes. The composition is clean and symmetrical, emphasizing heavy industrial scale and architectural precision in a high-end corporate photography style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-FVqobqKasU-gcLz-UMAq6gLaCZgoraU8-gxZZMNGezAyhnyyJznHkaNRTfKFq-yGN-ySNRj9h2HQSF92ci7mIPqzK0hID6jzRnkuL-o5g4r06Xs_-57klhPxuvyiKF-62yxqHhZTjAwS_d7vJUMu9gg9JGW28Qlwk19w_bOHNWMtmgj1WHKY7YpCpuVcmtks46820M_b4OAp90khgLy46ydtIr-wxLGEcmJ8KGPDhMafV1Rja_B789nPc0w_dYPiCBE-t48pAb1J')"></div>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg text-white mb-6 animate-fadeIn">Industries We Serve</h1>
+<div class="h-1.5 w-24 bg-[#F2A93B] mx-auto rounded-full"></div>
+</div>
+<!-- Geometric Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none geometric-bg"></div>
+</section>
+<!-- Intro Section -->
+<section class="py-section-padding px-margin-desktop max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-gutter items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-petroleum-gradient-end mb-8 border-l-4 border-primary pl-6">
+                        Fueling Growth Across Pakistan's Industrial Landscape
+                    </h2>
+</div>
+<div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-4">
+                        A3 Associates (Pvt) Ltd. stands as a cornerstone of energy reliability, delivering specialized petroleum solutions to the most demanding sectors in Pakistan. We understand that every industry has unique operational demands and regulatory environments.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant/80">
+                        From the heavy looms of Faisalabad's textile mills to the high-precision furnaces of the ceramics industry, our distribution network ensures uninterrupted power and productivity. Our commitment is to provide high-quality fuel that meets international standards, helping our partners achieve peak efficiency.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Industry Grid Section -->
+<section class="bg-surface-container-low py-section-padding relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-10 bg-surface chevron-divider rotate-180"></div>
+<div class="max-w-7xl mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-md tracking-widest uppercase mb-2 block">Our Expertise</span>
+<h3 class="font-headline-lg text-headline-lg text-petroleum-gradient-end">Sector-Specific Solutions</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+<!-- Cards -->
+<!-- 1. Transportation -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 0ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">local_shipping</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Transportation</h4>
+<p class="text-caption text-on-surface-variant">Fleet-wide fuel optimization for logistics and freight.</p>
+</div>
+<!-- 2. Oil & Gas -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 50ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">oil_barrel</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Oil &amp; Gas</h4>
+<p class="text-caption text-on-surface-variant">Supporting upstream and midstream operations.</p>
+</div>
+<!-- 3. Manufacturing -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 100ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">factory</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Manufacturing</h4>
+<p class="text-caption text-on-surface-variant">Powering the backbone of industrial production.</p>
+</div>
+<!-- 4. Power Generation -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 150ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">bolt</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Power Generation</h4>
+<p class="text-caption text-on-surface-variant">Reliable feedstock for private and national grids.</p>
+</div>
+<!-- 5. Cement -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 200ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">foundation</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Cement</h4>
+<p class="text-caption text-on-surface-variant">High-thermal fuel supplies for kiln operations.</p>
+</div>
+<!-- 6. Steel -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 250ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">precision_manufacturing</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Steel</h4>
+<p class="text-caption text-on-surface-variant">Industrial heating solutions for metal fabrication.</p>
+</div>
+<!-- 7. Textile -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 300ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">texture</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Textile</h4>
+<p class="text-caption text-on-surface-variant">Continuous energy for high-speed weaving units.</p>
+</div>
+<!-- 8. Chemical -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 350ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">science</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Chemical</h4>
+<p class="text-caption text-on-surface-variant">Process-specific energy for chemical synthesis.</p>
+</div>
+<!-- 9. Glass -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 400ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">wine_bar</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Glass</h4>
+<p class="text-caption text-on-surface-variant">Controlled combustion for glass melting.</p>
+</div>
+<!-- 10. Ceramics -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 450ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">grid_view</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Ceramics</h4>
+<p class="text-caption text-on-surface-variant">Energy solutions for high-temperature firing.</p>
+</div>
+<!-- 11. Food & Beverage -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 500ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">restaurant</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Food &amp; Beverage</h4>
+<p class="text-caption text-on-surface-variant">Clean energy for steam and boiler applications.</p>
+</div>
+<!-- 12. Agriculture -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 550ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">agriculture</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Agriculture</h4>
+<p class="text-caption text-on-surface-variant">Powering farming machinery and irrigation.</p>
+</div>
+<!-- 13. Mining -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 600ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">handyman</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Mining</h4>
+<p class="text-caption text-on-surface-variant">Heavy-duty fuel for remote extraction sites.</p>
+</div>
+<!-- 14. Construction -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 650ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">construction</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Construction</h4>
+<p class="text-caption text-on-surface-variant">On-site fuel delivery for infrastructure projects.</p>
+</div>
+<!-- 15. Telecommunications -->
+<div class="bg-white p-8 rounded-xl border-t-4 border-primary industry-card-hover transition-all duration-300 group duration-500 opacity-100 translate-y-0" style="transition-delay: 700ms;">
+<div class="bg-surface-container w-12 h-12 flex items-center justify-center rounded-lg mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white">cell_tower</span>
+</div>
+<h4 class="font-headline-md text-[18px] text-petroleum-gradient-end mb-2">Telecommunications</h4>
+<p class="text-caption text-on-surface-variant">Backup power for vital communication towers.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding px-margin-desktop bg-petroleum-gradient-end text-white relative overflow-hidden">
+
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="font-display-lg text-display-lg mb-8">Ready to Optimize Your Industry's Energy?</h2>
+<p class="font-body-lg text-body-lg mb-10 opacity-90">
+                    Contact our specialists today for a customized energy audit and a competitive quote tailored to your sector's needs.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-[#F2A93B] text-white px-10 py-4 rounded-lg font-label-md hover:bg-tertiary-container transition-all shadow-lg">
+                        Consult an Expert
+                    </button>
+<button class="border-2 border-primary-container text-primary-container px-10 py-4 rounded-lg font-label-md hover:bg-primary-container hover:text-white transition-all">
+                        View Product Range
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-petroleum-gradient-end dark:bg-surface-dark border-t border-white/10 pt-20 pb-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-padding w-full">
+<div class="space-y-6">
+<div class="h-16 mb-6 flex items-center"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-16 w-auto object-contain"></div>
+<p class="text-surface-variant/80 font-body-md">
+                    Leading petroleum solutions provider in Pakistan, committed to industrial excellence and energy stability.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-tertiary-fixed font-bold font-label-md mb-2">Quick Links</h5>
+<a class="text-surface-variant/80 font-body-md hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">Our Story</a>
+<a class="text-surface-variant/80 font-body-md hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">Product Portfolio</a>
+<a class="text-tertiary-fixed font-bold font-body-md" href="#">Industries We Serve</a>
+<a class="text-surface-variant/80 font-body-md hover:text-tertiary-fixed transition-colors hover:underline decoration-tertiary" href="#">Quality Standards</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-tertiary-fixed font-bold font-label-md mb-2">Connect</h5>
+<a class="text-surface-variant/80 font-body-md hover:text-tertiary-fixed transition-colors flex items-center gap-2" href="mailto:info@a3associate.pk">
+<span class="material-symbols-outlined text-[18px]">mail</span> info@a3associate.pk
+                </a>
+<a class="text-surface-variant/80 font-body-md hover:text-tertiary-fixed transition-colors flex items-center gap-2" href="https://www.a3associate.pk">
+<span class="material-symbols-outlined text-[18px]">language</span> www.a3associate.pk
+                </a>
+<div class="flex gap-4 mt-4">
+<a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">LinkedIn</a>
+<a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">Twitter</a>
+<a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#">Instagram</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-tertiary-fixed font-bold font-label-md mb-2">Headquarters</h5>
+<p class="text-surface-variant/80 font-body-md">
+                    Energy Plaza, Main Industrial Area,<br>Karachi, Pakistan
+                </p>
+<div class="mt-4 p-4 bg-white/5 rounded-lg border border-white/10">
+<p class="text-caption text-surface-variant/60">24/7 Dispatch Support Available</p>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-surface-variant/80 font-caption">
+                © 2024 A3 Associates (Pvt) Ltd. All rights reserved.
+            </p>
+<div class="flex gap-6">
+<a class="text-surface-variant/60 font-caption hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-surface-variant/60 font-caption hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and effects
+        document.querySelectorAll('.industry-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 1, 'wght' 400";
+            });
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.fontVariationSettings = "'FILL' 0, 'wght' 400";
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.industry-card-hover').forEach((el, i) => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-500');
+            el.style.transitionDelay = `${i * 50}ms`;
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

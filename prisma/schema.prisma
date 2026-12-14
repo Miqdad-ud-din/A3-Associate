@@ -1,0 +1,71 @@
+// Prisma schema for A3 Associates.
+// Datasource: Neon Postgres (provisioned via the Vercel Marketplace).
+// - DATABASE_URL  -> pooled (PgBouncer) connection, used by the app at runtime
+// - DIRECT_URL    -> direct connection, used by `prisma migrate` only
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum SubmissionStatus {
+  new
+  read
+  archived
+}
+
+model ContactSubmission {
+  id        String           @id @default(cuid())
+  name      String
+  email     String
+  company   String?
+  phone     String?
+  message   String
+  status    SubmissionStatus @default(new)
+  createdAt DateTime         @default(now())
+
+  @@index([createdAt])
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+}
+
+// Product/Industry content is editable from the admin area (no redeploy).
+// Seeded from 02-CONTENT-VERIFIED.md — NOT from the Stitch mockups.
+
+model Product {
+  id               String   @id @default(cuid())
+  slug             String   @unique
+  name             String
+  shortDescription String
+  fullDescription  String
+  // Array of { label, value } spec rows, e.g.
+  // { "label": "Density", "value": "820-845 kg/m3 at 15C" }
+  specs            Json
+  iconName         String
+  // Optional product photo URL, managed from the admin CMS. When set it takes
+  // precedence over the slug-named file under public/images/products/ and the
+  // Material Symbols icon on the public card (see lib/public-image.ts).
+  imageUrl         String?
+  sortOrder        Int
+  updatedAt        DateTime @updatedAt
+}
+
+model Industry {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  description String
+  iconName    String
+  sortOrder   Int
+  updatedAt   DateTime @updatedAt
+}

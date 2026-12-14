@@ -1,0 +1,14 @@
+# Paths excluded from Vercel deploys (.gitignore-style patterns).
+
+# Local-only maintenance scripts — must never be deployed. Includes the
+# interactive admin creator (scripts/create-admin.ts) and the DB seed, both
+# run locally against the same Neon database, never on Vercel.
+scripts/
+
+# Project documentation and design source — not referenced at build or runtime.
+*.md
+stitch-*.html
+
+# Local environment files (also gitignored; belt-and-suspenders for CLI deploys).
+.env
+.env*.local

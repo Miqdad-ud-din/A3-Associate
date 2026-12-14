@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Product Portfolio | A3 Associates (Pvt) Ltd.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#cb8818",
+                    "petroleum-gradient-end": "#1B2A4E",
+                    "primary-fixed": "#7bf6e9",
+                    "surface-container": "#eceef0",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#00504a",
+                    "on-surface": "#191c1e",
+                    "inverse-primary": "#5cdacd",
+                    "surface-container-highest": "#e0e3e5",
+                    "secondary-fixed": "#dae2ff",
+                    "outline-variant": "#bcc9c6",
+                    "error": "#ba1a1a",
+                    "primary-container": "#0fa89c",
+                    "tertiary-fixed-dim": "#ffb956",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#c2d1fe",
+                    "on-background": "#191c1e",
+                    "surface": "#f7f9fb",
+                    "background": "#f7f9fb",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#091a3d",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f7f9fb",
+                    "surface-container-low": "#f2f4f6",
+                    "tertiary": "#835400",
+                    "text-on-dark": "#FFFFFF",
+                    "on-tertiary-fixed": "#2a1800",
+                    "on-primary-container": "#003531",
+                    "surface-tint": "#006a62",
+                    "secondary": "#4f5d85",
+                    "primary": "#006a62",
+                    "secondary-fixed-dim": "#b7c6f2",
+                    "on-secondary-fixed-variant": "#37466b",
+                    "surface-container-high": "#e6e8ea",
+                    "inverse-surface": "#2d3133",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d8dadc",
+                    "inverse-on-surface": "#eff1f3",
+                    "primary-fixed-dim": "#5cdacd",
+                    "on-tertiary-container": "#432900",
+                    "surface-dark": "#111B33",
+                    "on-tertiary-fixed-variant": "#633f00",
+                    "outline": "#6c7a77",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e0e3e5",
+                    "on-surface-variant": "#3d4947",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#4a5980",
+                    "tertiary-fixed": "#ffddb5",
+                    "on-primary-fixed": "#00201d",
+                    "petroleum-gradient-start": "#0FA89C"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "margin-mobile": "20px",
+                    "base": "8px",
+                    "margin-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Open Sans"],
+                    "label-md": ["Open Sans"],
+                    "headline-md": ["Montserrat"],
+                    "display-lg-mobile": ["Montserrat"],
+                    "body-md": ["Open Sans"],
+                    "display-lg": ["Montserrat"],
+                    "caption": ["Open Sans"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .petroleum-mesh {
+            background-color: #f7f9fb;
+            background-image: radial-gradient(#1b2a4e08 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .chevron-divider {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-dark shadow-[0_4px_20px_rgba(27,42,78,0.08)]">
+<nav class="flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-petroleum-gradient-end dark:text-primary-fixed"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-12 w-auto object-contain"></div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">About Us</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary pb-1 font-label-md text-label-md" href="#">Products</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Industries</a>
+<a class="text-on-surface-variant dark:text-on-surface font-label-md text-label-md hover:text-primary-container transition-colors duration-200" href="#">Contact</a>
+<button class="bg-tertiary-container text-white px-6 py-2.5 rounded-lg font-label-md text-label-md active:scale-95 transition-transform">
+                    Get a Quote
+                </button>
+</div>
+<button class="md:hidden p-2">
+<span class="material-symbols-outlined text-petroleum-gradient-end">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[60vh] flex items-center justify-center overflow-hidden chevron-divider">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-petroleum-gradient-end/60 z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, high-angle shot of a modern industrial fuel terminal and gas station pump station at twilight. The scene is lit by professional cool-toned architectural lighting, creating long shadows and highlighting the metallic surfaces of fuel dispensers and steel overhead structures. The color palette is dominated by deep industrial navies and sharp teals, reflecting a corporate and stable energy infrastructure environment." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBpL_FuTcX3kjs3aW6mTxIH7ZMcY1KuKlmL-4yO0O5KajQe0nYBix19dMBJS4XPKECnlhDaT29HpGk1216iG1MlTAPVoaMYTTS_IPzgQP5i6vzYWMMZQ9V7uMH19T_aD9EFC-0Jbg6ApZ12FhsUGEqdKwHv0ZSGG5MqRNJvSjUAGvkiY-XxEW_wzMAz160bJoZGPgQ6etVEi-y1ZjiH9OgOman-4g1vyts022zJUh1hCBm6E_iRQx0HYwiaqDJ4eWi2CWM9eM6k0j0m')"></div>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg text-white mb-4">Product Portfolio</h1>
+<p class="text-white/80 font-body-lg text-body-lg max-w-2xl mx-auto">
+                    A comprehensive range of high-performance petroleum products, fuels, and industrial lubricants engineered for reliability and efficiency across global markets.
+                </p>
+</div>
+<!-- Geometric Overlay Decor -->
+<div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-surface to-transparent z-10"></div>
+</section>
+<!-- Product Grid Section -->
+<section class="py-section-padding px-margin-desktop max-w-7xl mx-auto petroleum-mesh">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-gutter">
+<div class="max-w-xl">
+<span class="text-primary font-label-md text-label-md tracking-widest uppercase mb-2 block">Energy Solutions</span>
+<h2 class="font-headline-lg text-headline-lg text-petroleum-gradient-end">Technical Specifications &amp; Fuel Grades</h2>
+</div>
+<div class="flex items-center gap-4 bg-white p-2 rounded-xl shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary p-2">filter_list</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Filter by Category</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">local_gas_station</span>
+</div>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded uppercase tracking-tighter">Premium Grade</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">High-Speed Diesel (HSD)</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        High-quality distillate fuel suitable for high-speed compression-ignition engines in transportation and industrial power generation.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">thermostat</span>
+                            Flash: 60°C min
+                        </span>
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">water_drop</span>
+                            Density: 840 kg/m³
+                        </span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">ev_station</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Motor Gasoline (MS)</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Optimized for internal combustion spark-ignition engines. Available in multiple RON ratings for diverse vehicular requirements.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            RON: 92/95/97
+                        </span>
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Low Sulfur
+                        </span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">propane_tank</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">LPG</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Clean-burning Liquefied Petroleum Gas for domestic heating, industrial processes, and alternative vehicle fuel applications.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Propane/Butane
+                        </span>
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            High Calorific
+                        </span>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">factory</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Furnace Oil (FO)</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Heavy fuel oil derived from crude distillation. Used predominantly in industrial boilers and large marine engines.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Viscosity: 180 cSt
+                        </span>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">oil_barrel</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">LDO</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Light Diesel Oil for low-speed engines and industrial burners where a clean burning heavy distillate is required.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Density: 0.85
+                        </span>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">flight</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Jet Fuel (Jet A-1)</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Kerosene-type fuel suitable for most turbine-engined aircraft. Formulated to strict international aviation standards.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Freezing: -47°C max
+                        </span>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">fireplace</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Kerosene Oil (SKO)</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Superior Kerosene Oil for domestic illumination, heating, and specialized industrial solvent applications.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Smoke Point: 18mm
+                        </span>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">engineering</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Bitumen</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Viscous black mixture of hydrocarbons, highly effective as a binder for road construction and waterproofing.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            VG-10 / VG-30
+                        </span>
+</div>
+</div>
+<!-- Product Card 9 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">science</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Base Oils</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Foundational oils for lubricant manufacturing. Refined from crude oil to meet specific chemical properties.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Group I / II / III
+                        </span>
+</div>
+</div>
+<!-- Product Card 10 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Lubricants</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        High-performance synthetic and mineral lubricants for automotive, industrial, and marine machinery.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Multi-grade
+                        </span>
+</div>
+</div>
+<!-- Product Card 11 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">dentistry</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">Naphtha</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Volatile liquid hydrocarbon mixture used as a feedstock for petrochemical crackers and high-octane gasoline.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Light / Heavy
+                        </span>
+</div>
+</div>
+<!-- Product Card 12 -->
+<div class="group bg-white rounded-xl shadow-[0_4px_20px_rgba(27,42,78,0.08)] border-t-4 border-primary p-6 hover:-translate-y-2 transition-all duration-300">
+<div class="flex justify-between items-start mb-6">
+<div class="bg-primary-container/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">format_paint</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-petroleum-gradient-end mb-3">MTO</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 leading-relaxed">
+                        Mineral Turpentine Oil. Solvent used in the paint industry, dry cleaning, and general cleaning/degreasing.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="flex items-center gap-1.5 bg-surface-container px-3 py-1.5 rounded-md text-caption font-label-md text-on-surface-variant">
+                            Aromatic Content: &lt; 20%
+                        </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Standards CTA -->
+<section class="py-section-padding bg-petroleum-gradient-end text-white relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary-container rounded-full blur-[120px]"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-tertiary-container rounded-full blur-[100px]"></div>
+</div>
+<div class="px-margin-desktop max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-gutter relative z-10">
+<div class="flex-1">
+<h2 class="font-headline-lg text-display-lg-mobile md:text-headline-lg mb-6">Need Custom Formulation or Bulk Supply?</h2>
+<p class="text-white/80 font-body-lg text-body-lg mb-8">
+                        Our technical team can provide detailed TDS and MSDS reports for all our products. We offer scalable supply solutions tailored to your industry requirements.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-tertiary-container text-white px-8 py-4 rounded-lg font-label-md text-label-md shadow-lg hover:brightness-110 transition-all">
+                            Request Technical Sheet
+                        </button>
+<button class="border border-white/30 text-white px-8 py-4 rounded-lg font-label-md text-label-md hover:bg-white/10 transition-all">
+                            Contact Sales Team
+                        </button>
+</div>
+</div>
+<div class="flex-1 w-full md:w-auto h-64 md:h-80 rounded-2xl overflow-hidden shadow-2xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="A macro close-up of a laboratory setting with high-end glass equipment containing amber-colored petroleum liquids. The lighting is crisp and surgical, emphasizing purity and technical precision. The background shows a modern, clean industrial lab with stainless steel surfaces and subtle glowing LED status indicators." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDz1o5WrY6GDH32-jeF5d0tnYIzDluqVe4Ar36_oZ5a_MYpgbAt0LziriMwRVvQJeVpieSwROSKGDky1lYQg--9zZVEKx1PhGuixyz2riMupgA0Rrci2j88n5h8Xz4yWGq9qXLf42oH7rpVIg69tn7wh0QADPKoQVqySa6Pl16HJH4uBp70TIjTZdAvjNfVOZGHyJOVCtCXU4z7ovEsOGLJIXhI1kjOA4B0a0k2EutriKWFPq1n-VZeaF4dwj-9GGn3_lkLKophNAaj')"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-petroleum-gradient-end dark:bg-surface-dark border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-padding w-full max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-lg text-headline-lg font-bold text-white mb-6"><img src="logo-placeholder.png" alt="A3 Associates (Pvt) Ltd. Logo" class="h-16 w-auto object-contain mb-6 brightness-0 invert"></div>
+<p class="text-surface-variant/80 font-body-md text-body-md mb-6">
+                    Pioneering excellence in energy supply and petroleum trading since 2024.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold font-label-md mb-2">Quick Links</h4>
+<a class="text-surface-variant/80 font-body-md text-body-md hover:text-tertiary-fixed transition-colors" href="#">Home</a>
+<a class="text-surface-variant/80 font-body-md text-body-md hover:text-tertiary-fixed transition-colors" href="#">About Us</a>
+<a class="text-tertiary-fixed font-bold font-body-md text-body-md" href="#">Products</a>
+<a class="text-surface-variant/80 font-body-md text-body-md hover:text-tertiary-fixed transition-colors" href="#">Industries</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold font-label-md mb-2">Contact Us</h4>
+<a class="text-surface-variant/80 font-body-md text-body-md hover:text-tertiary-fixed transition-colors flex items-center gap-2" href="mailto:info@a3associate.pk">
+<span class="material-symbols-outlined text-[20px]">mail</span> info@a3associate.pk
+                </a>
+<a class="text-surface-variant/80 font-body-md text-body-md hover:text-tertiary-fixed transition-colors flex items-center gap-2" href="https://www.a3associate.pk" target="_blank">
+<span class="material-symbols-outlined text-[20px]">language</span> www.a3associate.pk
+                </a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold font-label-md mb-2">Connect</h4>
+<div class="flex gap-4">
+<a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-surface-variant/80 hover:text-tertiary-fixed transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+<p class="text-caption text-surface-variant/60 mt-4">
+                    © 2024 A3 Associates (Pvt) Ltd. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for product cards
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.querySelector('.material-symbols-outlined').style.transform = 'scale(1.1) rotate(-5deg)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.querySelector('.material-symbols-outlined').style.transform = 'scale(1) rotate(0)';
+            });
+        });
+    </script>
+</body>
+</html>
